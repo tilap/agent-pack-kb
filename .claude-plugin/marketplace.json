@@ -1,0 +1,19 @@
+{
+  "name": "agent-pack-kb",
+  "description": "Claude Code and Cursor plugins for personal knowledge bases: a software playbook and foreign languages.",
+  "owner": {
+    "name": "Julien La Vinh"
+  },
+  "plugins": [
+    {
+      "name": "kb",
+      "source": "./plugins/kb",
+      "description": "A software playbook of how-tos and practices learned while developing: store, search and re-verify them through the bundled tilap-data MCP client."
+    },
+    {
+      "name": "lang",
+      "source": "./plugins/lang",
+      "description": "A private glossary of foreign-language expressions and their French translation, through the bundled tilap-data MCP client."
+    }
+  ]
+}

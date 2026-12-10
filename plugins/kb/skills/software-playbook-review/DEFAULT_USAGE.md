@@ -1,0 +1,1 @@
+- **Software playbook.** If the `software-playbook-review` skill is available, use it only when the user invokes `/kb:software-playbook-review` to check the facts of the oldest playbook entries against official sources and propose updates for approval.

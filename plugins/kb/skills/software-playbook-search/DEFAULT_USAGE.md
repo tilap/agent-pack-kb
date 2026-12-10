@@ -1,0 +1,1 @@
+- **Software playbook.** If the `software-playbook-search` skill is available, use it before designing or implementing a technical topic (env vars, auth, data fetching, testing, deployment, project structure) to read the owner's proven practices through the tilap-data MCP and apply the matching ones.

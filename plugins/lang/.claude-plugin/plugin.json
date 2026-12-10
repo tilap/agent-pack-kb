@@ -1,0 +1,25 @@
+{
+  "name": "lang",
+  "version": "0.1.0",
+  "description": "A private glossary of foreign-language expressions and their French translation, through the bundled tilap-data MCP client.",
+  "author": {
+    "name": "Julien La Vinh"
+  },
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/tilap/agent-pack-kb/blob/main/plugins/lang/PRIVACY.md",
+  "userConfig": {
+    "notes_url": {
+      "type": "string",
+      "title": "tilap-data MCP URL",
+      "description": "Full URL of the tilap-data server, for example https://example.com/api/mcp",
+      "required": true
+    },
+    "notes_token": {
+      "type": "string",
+      "title": "tilap-data API token",
+      "description": "Bearer token (omk_...) with full access, created in the site back-office",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

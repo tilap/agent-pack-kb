@@ -1,0 +1,29 @@
+{
+  "name": "kb",
+  "version": "0.1.0",
+  "description": "A software playbook of how-tos and practices learned while developing: store, search and re-verify them through the bundled tilap-data MCP client.",
+  "author": {
+    "name": "Julien La Vinh"
+  },
+  "license": "MIT",
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "NOTES_URL": {
+        "type": "string",
+        "title": "tilap-data MCP URL",
+        "description": "Full URL of the tilap-data server, for example https://example.com/api/mcp"
+      },
+      "NOTES_TOKEN": {
+        "type": "string",
+        "title": "tilap-data API token",
+        "description": "Bearer token (omk_...) with full access, created in the site back-office"
+      }
+    },
+    "required": [
+      "NOTES_URL",
+      "NOTES_TOKEN"
+    ]
+  }
+}

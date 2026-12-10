@@ -1,0 +1,1 @@
+- **Software playbook.** If the `software-playbook` skill is available, use it only when the user invokes `/kb:software-playbook` to add or update one proven dev practice in their playbook through the tilap-data MCP. It does not create a file.
